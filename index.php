@@ -1,5 +1,4 @@
 <?php
-require "connect.php";
 
 // Data produk dalam associative array
 $produk = [
